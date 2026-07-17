@@ -1,0 +1,28 @@
+# Compiled Java class files
+*.class
+bin/
+out/
+target/
+
+# IDE specific files (VS Code, Eclipse, IntelliJ)
+.vscode/
+.idea/
+*.iml
+*.project
+*.classpath
+.settings/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Large media files (Prevents uploading heavy screen recordings)
+output/*.mp4
+output/*.mov
+output/*.avi
+
+# Application specific output folders (Ignore actual encrypted files, keep the folder)
+encrypted_files/*
+!encrypted_files/.gitkeep
+decrypted_files/*
+!decrypted_files/.gitkeep
